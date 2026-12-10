@@ -1,12 +1,20 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="VVORTEX — Systems / Software / Engineering" width="100%">
+<img src="assets/wincore-banner.webp" alt="Wincore Computer Systems Corporation — Advanced Computing & Software Engineering" width="100%">
 
 <br>
 
-**INDEPENDENT COMPUTING • LOW-LEVEL SYSTEMS • SOFTWARE ENGINEERING**
+<img src="assets/boot-sequence.gif" alt="WINCORE SYSTEMS — ROM CHECK OK — MEMORY OK — SYSTEM READY" width="100%">
 
-[ ABOUT ](#about) · [ CURRENT WORK ](#current-work) · [ TOOLKIT ](#toolkit) · [ ACTIVITY ](#activity)
+<br>
+
+[![SYSTEMS ENGINEERING](https://img.shields.io/badge/SYSTEMS-ENGINEERING-171717?style=for-the-badge&labelColor=9d3b20)](#engineering)
+[![LOW LEVEL](https://img.shields.io/badge/LOW--LEVEL-SOFTWARE-171717?style=for-the-badge&labelColor=b77b19)](#engineering)
+[![INFRASTRUCTURE](https://img.shields.io/badge/COMPUTING-INFRASTRUCTURE-171717?style=for-the-badge&labelColor=376b45)](#engineering)
+
+**ADVANCED COMPUTING & SOFTWARE ENGINEERING**
+
+`WINCORE PERSONAL COMPUTING DIVISION  /  EST. 1985`
 
 </div>
 
@@ -15,22 +23,22 @@
 ## SYSTEM INFORMATION
 
 ```text
- USER       : vvortex
- DESIGNATION: MLOps Engineer
- INTERESTS  : Operating Systems / Infrastructure / Backend Engineering
- ENVIRONMENT: Linux • Windows • QEMU
- STATUS     : Building and learning in public
+ USER        : ***
+ DESIGNATION : ***
+ INTERESTS   : ***
+ ENVIRONMENT : ***
+ STATUS      : ***
 ```
 
-## ABOUT
+## 01 / ENGINEERING
 
-I work across software engineering and infrastructure, with a particular interest in understanding systems from the ground up.
+I work across software engineering and infrastructure, with a particular interest in understanding computer systems from the ground up.
 
-My main focus is low-level computing, operating system development, Linux infrastructure, automation, and backend services. I enjoy projects that combine careful engineering with a strong technical identity.
+My main interests include operating system development, low-level software, Linux infrastructure, automation, and backend engineering.
 
-> Build the machinery. Understand every layer. Keep it maintainable.
+> BUILD THE MACHINERY. UNDERSTAND EVERY LAYER.
 
-## CURRENT WORK
+## 02 / CURRENT PROJECTS
 
 <table>
 <tr>
@@ -38,32 +46,32 @@ My main focus is low-level computing, operating system development, Linux infras
 
 ### [WINCHESTER OPERATING SYSTEM](https://github.com/sevenlies-music/WOS)
 
-**WOS — Independent x86 operating system**
+**WOS — 32-bit x86 operating system**
 
-A ground-up 32-bit x86 OS project targeting the classic PC platform.
+An independent operating system project targeting the classic IBM PC-compatible platform.
 
-- Custom BIOS boot infrastructure
-- Kernel and memory-management foundations
+- Legacy BIOS boot process
+- Custom bootloader and kernel
 - x86 architecture and hardware interfaces
 - QEMU-based development and testing
 
-<sub>FOCUS: C · C++ · Rust · NASM · x86</sub>
+<sub>ENGINEERING: C · C++ · RUST · NASM · x86</sub>
 
 </td>
 <td width="50%" valign="top">
 
 ### [NATIONAL MICROCIRCUIT CORPORATION](https://github.com/sevenlies-music/NMC-National-Microcircuit-Corporation)
 
-**NMC — Fictional semiconductor company**
+**NMC — Fictional semiconductor manufacturer**
 
-A detailed fictional computing manufacturer and multi-site web project, with its own processor history, product families, architectures, and technical documentation.
+A fictional computer hardware corporation with its own processor history, product families, architectures, and technical documentation.
 
-- Shared data model
-- Multi-site architecture
-- Product catalogues and comparison concepts
-- Corporate world-building
+- Corporate identity and product catalogue
+- Processor and microcircuit history
+- Multi-site web architecture
+- Technical world-building
 
-<sub>FOCUS: HTML · CSS · JavaScript · Nginx</sub>
+<sub>ENGINEERING: HTML · CSS · JAVASCRIPT</sub>
 
 </td>
 </tr>
@@ -72,11 +80,11 @@ A detailed fictional computing manufacturer and multi-site web project, with its
 
 ### [ECC](https://github.com/sevenlies-music/ECC)
 
-**Backend, agent and bot development**
+**Python backend / agent / bot**
 
 A Python project organised around separate backend, agent, and bot components.
 
-<sub>FOCUS: Python · FastAPI · aiogram</sub>
+<sub>ENGINEERING: PYTHON</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -85,33 +93,33 @@ A Python project organised around separate backend, agent, and bot components.
 
 **Containerised web infrastructure**
 
-A website project with a Docker-based deployment setup and Nginx configuration.
+A website project with a Docker-based deployment environment and Nginx configuration.
 
-<sub>FOCUS: Docker · Nginx · HTML · CSS · JavaScript</sub>
+<sub>ENGINEERING: DOCKER · NGINX · WEB</sub>
 
 </td>
 </tr>
 </table>
 
-<sub>Some project repositories may be private or inaccessible to visitors. NMC is a fictional educational project; it is not a real semiconductor manufacturer.</sub>
+<sub>Some project repositories are private and may not be accessible to profile visitors. NMC is a fictional educational project, not a real semiconductor manufacturer.</sub>
 
-## TOOLKIT
+## 03 / ENGINEERING TOOLKIT
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,rust,python,bash,linux,docker,nginx,git,github,cmake,vscode&theme=dark" alt="Technology icons">
+<img src="https://skillicons.dev/icons?i=c,cpp,rust,python,bash,linux,docker,nginx,git,github,cmake&theme=dark" alt="Programming languages and engineering tools">
 
 </div>
 
-| AREA | TECHNOLOGIES |
+| DEPARTMENT | EQUIPMENT |
 |:--|:--|
-| Systems | C, C++, Rust, NASM, x86 |
-| Infrastructure | Linux, Docker, Nginx, Bash |
-| Backend | Python, FastAPI |
-| Development | Git, CMake, QEMU |
-| Web | HTML, CSS, JavaScript |
+| SYSTEMS SOFTWARE | C · C++ · Rust · NASM · x86 |
+| INFRASTRUCTURE | Linux · Docker · Nginx · Bash |
+| BACKEND | Python |
+| DEVELOPMENT | Git · CMake · QEMU |
+| WEB SYSTEMS | HTML · CSS · JavaScript |
 
-## ENGINEERING INTERESTS
+## 04 / RESEARCH & DEVELOPMENT
 
 - Operating system architecture and kernel development
 - Boot processes, memory management, interrupts, and hardware interfaces
@@ -119,7 +127,7 @@ A website project with a Docker-based deployment setup and Nginx configuration.
 - Containerisation and deployment workflows
 - Backend services and maintainable system design
 
-## ACTIVITY
+## 05 / ACTIVITY REPORT
 
 <div align="center">
 
@@ -127,16 +135,22 @@ A website project with a Docker-based deployment setup and Nginx configuration.
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sevenlies-music&layout=compact&hide_border=true&bg_color=050505&title_color=ffb21c&text_color=e8dfd1" alt="Most used languages">
 
-<img src="https://streak-stats.demolab.com?user=sevenlies-music&hide_border=true&background=050505&ring=ffb21c&fire=f36a1d&currStreakLabel=e8dfd1&sideLabels=e8dfd1&currStreakNum=e8dfd1&sideNums=e8dfd1&dates=9b9285" alt="GitHub contribution streak">
+<img src="https://streak-stats.demolab.com?user=sevenlies-music&hide_border=true&background=050505&ring=ffb21c&fire=f36a1d&currStreakLabel=e8dfd1&sideLabels=e8dfd1&currStreakNum=e8dfd1&sideNums=e8dfd1&dates=9b9285" alt="Contribution streak">
 
 </div>
 
-## TRANSMISSION
+## 06 / TRANSMISSION
 
 <div align="center">
 
-**Thanks for visiting.**
+```text
+WINCORE COMPUTER SYSTEMS CORPORATION
+ADVANCED COMPUTING & SOFTWARE ENGINEERING
 
-`END OF TRANSMISSION — VVORTEX COMPUTING / 2026`
+ALL SYSTEMS OPERATIONAL.
+END OF TRANSMISSION.
+```
+
+<sub>© 1985 · WINCORE COMPUTER SYSTEMS CORPORATION · ALL RIGHTS RESERVED</sub>
 
 </div>
